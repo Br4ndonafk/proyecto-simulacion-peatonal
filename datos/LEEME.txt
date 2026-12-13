@@ -1,0 +1,1 @@
+Copiar aquí flujo-peatonal-tick-final.csv (lo genera analizar_simulacion.py).
