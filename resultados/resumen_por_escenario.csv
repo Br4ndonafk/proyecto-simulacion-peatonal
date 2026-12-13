@@ -1,0 +1,7 @@
+,total-cruzados,total-cruzados,total-cruzados,total-cruzados,total-conflictos,total-conflictos,total-conflictos,total-conflictos,tiempo-promedio-cruce,tiempo-promedio-cruce,tiempo-promedio-cruce,tiempo-promedio-cruce,tiempo-cruce-valido,tiempo-cruce-valido,tiempo-cruce-valido,tiempo-cruce-valido,velocidad-promedio-actual,velocidad-promedio-actual,velocidad-promedio-actual,velocidad-promedio-actual,count peatones,count peatones,count peatones,count peatones
+,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max
+Escenario,,,,,,,,,,,,,,,,,,,,,,,,
+1. Sistema Limpio,3.45,4.16,0,27,157436.67,34311.39,82752,255586,43.27,29.15,0.0,89.0,62.22,6.55,49.0,89.0,0.0,0.0,0.0,0.02,256.02,63.41,138,400
+2. Con Obstáculo,1.73,2.72,0,20,158752.91,33777.13,95343,254076,30.39,31.37,0.0,91.0,61.91,7.29,49.0,91.0,0.0,0.0,0.0,0.02,248.43,64.72,152,374
+3. Carriles Ordenados,269.1,133.27,14,584,23135.46,23558.16,190,102272,67.28,1.38,62.63,73.56,67.28,1.38,62.63,73.56,0.21,0.21,0.0,0.55,55.79,27.88,7,193
+4. Obstáculo + Carriles,83.44,87.53,0,305,67793.82,10457.58,45055,131250,57.4,18.77,0.0,88.0,63.08,5.32,50.0,88.0,0.02,0.03,0.0,0.14,90.65,19.72,61,195

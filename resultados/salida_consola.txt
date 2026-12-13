@@ -1,0 +1,77 @@
+Tick final guardado en flujo-peatonal-tick-final.csv (25600 corridas).
+================================================================================
+RESUMEN ESTADÍSTICO POR ESCENARIO (tick final)
+================================================================================
+                        total-cruzados                  total-conflictos                          tiempo-promedio-cruce                      tiempo-cruce-valido                     velocidad-promedio-actual                  count peatones                 
+                                  mean     std min  max             mean       std    min     max                  mean    std    min    max                mean   std    min    max                      mean   std  min   max           mean    std  min  max
+Escenario                                                                                                                                                                                                                                                      
+1. Sistema Limpio                 3.45    4.16   0   27        157436.67  34311.39  82752  255586                 43.27  29.15   0.00  89.00               62.22  6.55  49.00  89.00                      0.00  0.00  0.0  0.02         256.02  63.41  138  400
+2. Con Obstáculo                  1.73    2.72   0   20        158752.91  33777.13  95343  254076                 30.39  31.37   0.00  91.00               61.91  7.29  49.00  91.00                      0.00  0.00  0.0  0.02         248.43  64.72  152  374
+3. Carriles Ordenados           269.10  133.27  14  584         23135.46  23558.16    190  102272                 67.28   1.38  62.63  73.56               67.28  1.38  62.63  73.56                      0.21  0.21  0.0  0.55          55.79  27.88    7  193
+4. Obstáculo + Carriles          83.44   87.53   0  305         67793.82  10457.58  45055  131250                 57.40  18.77   0.00  88.00               63.08  5.32  50.00  88.00                      0.02  0.03  0.0  0.14          90.65  19.72   61  195
+
+================================================================================
+CORRIDAS SIN NINGÚN CRUCE (%)
+================================================================================
+Escenario
+1. Sistema Limpio          30.5
+2. Con Obstáculo           50.9
+3. Carriles Ordenados       0.0
+4. Obstáculo + Carriles     9.0
+Name: sin_cruce, dtype: float64
+
+================================================================================
+EFECTO DE LA DEMANDA (medias por escenario y tasas izq/der)
+================================================================================
+                                 total-cruzados  total-conflictos  tiempo-promedio-cruce  % demanda atendida
+Escenario               demanda                                                                             
+1. Sistema Limpio       15/15              4.34         118176.18                  50.11                 1.4
+                        15/30              4.05         159613.30                  47.09                 0.9
+                        30/15              4.18         159283.29                  47.27                 0.9
+                        30/30              1.22         192673.91                  28.61                 0.2
+2. Con Obstáculo        15/15              2.17         125815.89                  36.93                 0.7
+                        15/30              2.08         159310.43                  32.45                 0.5
+                        30/15              2.03         159460.36                  32.79                 0.5
+                        30/30              0.66         190424.98                  19.39                 0.1
+3. Carriles Ordenados   15/15            238.42           8185.19                  66.50                79.5
+                        15/30            274.31          23042.41                  67.28                61.0
+                        30/15            275.79          22958.10                  67.36                61.3
+                        30/30            287.86          38356.16                  67.97                48.0
+4. Obstáculo + Carriles 15/15             66.17          59927.56                  56.97                22.1
+                        15/30             88.66          66507.21                  57.19                19.7
+                        30/15             87.10          66925.94                  57.96                19.4
+                        30/30             91.85          77814.58                  57.47                15.3
+
+================================================================================
+INTERVALOS DE CONFIANZA AL 95 %
+================================================================================
+
+total-cruzados:
+  1. Sistema Limpio          | Media:      3.45 | IC 95%: [     3.35,      3.55] | n = 6400
+  2. Con Obstáculo           | Media:      1.73 | IC 95%: [     1.67,      1.80] | n = 6400
+  3. Carriles Ordenados      | Media:    269.10 | IC 95%: [   265.83,    272.36] | n = 6400
+  4. Obstáculo + Carriles    | Media:     83.44 | IC 95%: [    81.30,     85.59] | n = 6400
+
+tiempo-promedio-cruce:
+  1. Sistema Limpio          | Media:     43.27 | IC 95%: [    42.56,     43.99] | n = 6400
+  2. Con Obstáculo           | Media:     30.39 | IC 95%: [    29.62,     31.16] | n = 6400
+  3. Carriles Ordenados      | Media:     67.28 | IC 95%: [    67.24,     67.31] | n = 6400
+  4. Obstáculo + Carriles    | Media:     57.40 | IC 95%: [    56.94,     57.86] | n = 6400
+
+================================================================================
+PRUEBAS DE HIPÓTESIS (t de Welch, Mann-Whitney y d de Cohen)
+================================================================================
+1. Sistema Limpio vs 3. Carriles Ordenados [total-cruzados]: 3.45 -> 269.10 (+7704.1 %) | t = 159.39, p = < 1e-300, p(MW) = 0.00e+00, d = 2.82 -> SIGNIFICATIVO
+2. Con Obstáculo vs 4. Obstáculo + Carriles [total-cruzados]: 1.73 -> 83.44 (+4712.4 %) | t = 74.65, p = < 1e-300, p(MW) = 0.00e+00, d = 1.32 -> SIGNIFICATIVO
+4. Obstáculo + Carriles vs 3. Carriles Ordenados [total-cruzados]: 83.44 -> 269.10 (+222.5 %) | t = 93.15, p = < 1e-300, p(MW) = 0.00e+00, d = 1.65 -> SIGNIFICATIVO
+1. Sistema Limpio vs 3. Carriles Ordenados [total-conflictos]: 157436.67 -> 23135.46 (-85.3 %) | t = -258.14, p = < 1e-300, p(MW) = 0.00e+00, d = -4.56 -> SIGNIFICATIVO
+2. Con Obstáculo vs 4. Obstáculo + Carriles [total-conflictos]: 158752.91 -> 67793.82 (-57.3 %) | t = -205.80, p = < 1e-300, p(MW) = 0.00e+00, d = -3.64 -> SIGNIFICATIVO
+4. Obstáculo + Carriles vs 3. Carriles Ordenados [total-conflictos]: 67793.82 -> 23135.46 (-65.9 %) | t = -138.61, p = < 1e-300, p(MW) = 0.00e+00, d = -2.45 -> SIGNIFICATIVO
+1. Sistema Limpio vs 3. Carriles Ordenados [tiempo-promedio-cruce]: 43.27 -> 67.28 (+55.5 %) | t = 65.80, p = < 1e-300, p(MW) = 0.00e+00, d = 1.16 -> SIGNIFICATIVO
+2. Con Obstáculo vs 4. Obstáculo + Carriles [tiempo-promedio-cruce]: 30.39 -> 57.40 (+88.8 %) | t = 59.10, p = < 1e-300, p(MW) = 0.00e+00, d = 1.04 -> SIGNIFICATIVO
+4. Obstáculo + Carriles vs 3. Carriles Ordenados [tiempo-promedio-cruce]: 57.40 -> 67.28 (+17.2 %) | t = 42.00, p = < 1e-300, p(MW) = 0.00e+00, d = 0.74 -> SIGNIFICATIVO
+1. Sistema Limpio vs 3. Carriles Ordenados [tiempo-cruce-valido]: 62.22 -> 67.28 (+8.1 %) | t = 50.76, p = < 1e-300, p(MW) = 0.00e+00, d = 1.07 -> SIGNIFICATIVO
+2. Con Obstáculo vs 4. Obstáculo + Carriles [tiempo-cruce-valido]: 61.91 -> 63.08 (+1.9 %) | t = 7.97, p = 1.98e-15, p(MW) = 1.36e-40, d = 0.18 -> SIGNIFICATIVO
+4. Obstáculo + Carriles vs 3. Carriles Ordenados [tiempo-cruce-valido]: 63.08 -> 67.28 (+6.6 %) | t = 58.35, p = < 1e-300, p(MW) = 0.00e+00, d = 1.08 -> SIGNIFICATIVO
+
+Resultados y gráficas guardados en la carpeta resultados/
